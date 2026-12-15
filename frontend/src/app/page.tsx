@@ -1,4 +1,10 @@
-import { TriangleAlert } from "lucide-react";
+import {
+  Banknote,
+  Briefcase,
+  CalendarRange,
+  TrendingUp,
+  TriangleAlert,
+} from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import {
   InteractivePie,
@@ -188,10 +194,11 @@ export default async function OverviewPage(): Promise<React.JSX.Element> {
       >
         <Card className="justify-center">
           <CardHeader>
-            <p className="text-muted-foreground text-xs tracking-widest uppercase">
+            <p className="text-muted-foreground flex items-center gap-2 text-xs tracking-widest uppercase">
+              <Briefcase aria-hidden className="size-3.5" />
               {t("total")}
             </p>
-            <CardTitle className="font-serif text-3xl">
+            <CardTitle className="font-sans text-3xl font-bold">
               <Amount
                 value={summary.total_value}
                 locale={locale}
@@ -203,7 +210,8 @@ export default async function OverviewPage(): Promise<React.JSX.Element> {
         </Card>
         <Card className="justify-center">
           <CardHeader>
-            <p className="text-muted-foreground text-xs tracking-widest uppercase">
+            <p className="text-muted-foreground flex items-center gap-2 text-xs tracking-widest uppercase">
+              <TrendingUp aria-hidden className="size-3.5" />
               {t("gain")}
             </p>
             <CardTitle className="text-xl">
@@ -218,7 +226,8 @@ export default async function OverviewPage(): Promise<React.JSX.Element> {
         </Card>
         <Card className="justify-center">
           <CardHeader>
-            <p className="text-muted-foreground text-xs tracking-widest uppercase">
+            <p className="text-muted-foreground flex items-center gap-2 text-xs tracking-widest uppercase">
+              <CalendarRange aria-hidden className="size-3.5" />
               {t("change")}
             </p>
             <CardTitle className="text-xl">
@@ -234,10 +243,11 @@ export default async function OverviewPage(): Promise<React.JSX.Element> {
         </Card>
         <Card className="justify-center">
           <CardHeader>
-            <p className="text-muted-foreground text-xs tracking-widest uppercase">
+            <p className="text-muted-foreground flex items-center gap-2 text-xs tracking-widest uppercase">
+              <Banknote aria-hidden className="size-3.5" />
               {t("cash")}
             </p>
-            <CardTitle className="text-xl">
+            <CardTitle className="font-sans! text-xl font-bold">
               <Amount
                 value={summary.cash_total}
                 locale={locale}

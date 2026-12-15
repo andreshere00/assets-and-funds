@@ -391,7 +391,7 @@ export function PerformancePlot({
   return (
     <div className="flex flex-col gap-4">
       <div className="flex flex-col gap-1">
-        <span className="font-serif text-4xl tabular-nums">
+        <span className="font-sans text-4xl font-bold tabular-nums">
           <Amount
             value={{ amount: point.value, currency }}
             locale={locale}
